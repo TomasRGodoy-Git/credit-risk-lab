@@ -1,0 +1,18 @@
+# Python artefacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Heavy regenerable datasets (recreated deterministically by running the pipeline)
+credit_lab/loans.csv
+credit_lab/predictions.csv
+scorecard_lab/points.csv
+monte_carlo_lab/paths.csv
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
