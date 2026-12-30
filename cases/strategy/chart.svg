@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="420" viewBox="0 0 1120 420" font-family="Arial,sans-serif" fill="#112d49">
+<rect width="1120" height="420" fill="#f5f9fa"/>
+<text x="42" y="52" font-size="20" font-weight="bold" fill="#006962">CREDIT RISK LAB   /   SYNTHETIC DATA</text>
+<text x="42" y="108" font-size="36" font-weight="bold">Incremental NPV · 12 months</text>
+<g transform="translate(0 160)"><text x="42" y="24" font-size="24">Base case</text><rect x="640" width="249.46813725490196" height="32" fill="#00796f"/><text x="1070" y="25" text-anchor="end" font-size="25">€2785.64</text></g>
+<g transform="translate(0 235)"><text x="42" y="24" font-size="24">8% discount rate</text><rect x="355" width="285" height="32" fill="#153b59"/><text x="1070" y="25" text-anchor="end" font-size="25">−€3182.40</text></g>
+<path d="M640 145V365" stroke="#718491"/></svg>
